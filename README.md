@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./horizon-dark.svg" />
-    <img src="./horizon-light.svg" alt="Khoa Luong, software engineering student and open-source enthusiast" width="880" />
+    <img src="./horizon-light.svg" alt="Khoa Luong, software engineering student. I like tinkering with stuff a bit too much." width="880" />
   </picture>
 </p>
 
